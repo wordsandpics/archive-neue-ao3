@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.5
+Skin fix (the userstyle is unchanged).
+- **Chapter index:** the chapter list is no longer cut off. It sits on one line with "Go", and "Full-Page Index" is below.
+
 ## 0.7.4
 Skin fix (the userstyle is unchanged).
 - **Buttons:** the mouse pointer turns into a hand over every button, not only over some.
