@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.7
+Skin fixes (the userstyle is unchanged).
+- **Links:** links inside a sentence (notes, summaries, "Works inspired by this one") are underlined again, so they look like links.
+- **Kudos:** the "Thank you for leaving kudos!" message no longer has an inner shadow.
+
 ## 0.7.6
 Skin fixes (the userstyle is unchanged).
 - **Bookmarks:** the bookmark icons no longer cover the "Bookmarked by" line and date in a work's bookmark list, or the title and author in a bookmark blurb.
