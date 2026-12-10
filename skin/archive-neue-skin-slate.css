@@ -247,7 +247,8 @@ span.action.top, span.action.top a { background: none !important; background-ima
 .AO3E--hide-works--msg { margin: 1rem 0 0.35rem !important; color: #aeb6c6 !important; }
 .AO3E--hide-works--msg + .actions { margin: 0 0 1.5rem !important; }
 .blurb .header h4.heading { margin-right: 0 !important; }
-.bookmark.blurb .header h4.heading { margin-right: 2.5rem !important; }
+.bookmark.blurb .header h4.heading { margin-right: 4.5rem !important; }
+.bookmark .short .header h5.heading, .bookmark .short .header .datetime { margin-left: 35px !important; }
 #collection-form, form#new_collection_item { background: none !important; box-shadow: none !important; border: 0 !important; padding: 0 !important; }
 #collection-form dt label { color: #aeb6c6 !important; font-size: 0.875rem !important; font-weight: 500 !important; }
 #collection-form p label, #bookmark-form p label { color: #e6e9ef !important; }

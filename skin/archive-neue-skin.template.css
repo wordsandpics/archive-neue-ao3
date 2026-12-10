@@ -319,7 +319,9 @@ span.action.top, span.action.top a { background: none; background-image: none; b
 
 /* AO3 keeps room on the right of a work's title for something we don't show; bookmarks keep room for their count */
 .blurb .header h4.heading { margin-right: 0; }
-.bookmark.blurb .header h4.heading { margin-right: 2.5rem; }
+.bookmark.blurb .header h4.heading { margin-right: 4.5rem; }
+/* The list of who bookmarked a work: AO3 puts the bookmark icon top left, so the name and date need room beside it */
+.bookmark .short .header h5.heading, .bookmark .short .header .datetime { margin-left: 35px; }
 
 /* "Invite to collections" on a work: AO3 draws a white panel with a shadow around the form; its labels were near-black */
 #collection-form, form#new_collection_item { background: none; box-shadow: none; border: 0; padding: 0; }
