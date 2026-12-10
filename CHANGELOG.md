@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.6
+Skin fixes (the userstyle is unchanged).
+- **Bookmarks:** the bookmark icons no longer cover the "Bookmarked by" line and date in a work's bookmark list, or the title and author in a bookmark blurb.
+
 ## 0.7.5
 Skin fix (the userstyle is unchanged).
 - **Chapter index:** the chapter list is no longer cut off. It sits on one line with "Go", and "Full-Page Index" is below.
