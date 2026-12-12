@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.8
+Userstyle and skin.
+- **Text boxes:** the text you type is bigger (work text, summary, notes, comments).
+- **Headings:** the heavy double line under headings in works and other written text is now a thin single line.
+
 ## 0.7.7
 Skin fixes (the userstyle is unchanged).
 - **Links:** links inside a sentence (notes, summaries, "Works inspired by this one") are underlined again, so they look like links.
