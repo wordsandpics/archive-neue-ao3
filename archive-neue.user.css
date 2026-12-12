@@ -582,6 +582,7 @@ h2.heading > img[src*="lockblue"] { margin: 0; vertical-align: -0.02em !importan
 #chapters .userstuff blockquote { margin: 1.5em 0; padding: 0 0 0 1.25em; border-left: 2px solid var(--line-2); }
 #chapters .userstuff hr { width: 3rem; margin: 2.5em auto; border: 0; border-top: 1px solid var(--line-2); }
 #chapters .userstuff h1, #chapters .userstuff h2, #chapters .userstuff h3, #chapters .userstuff h4 { font-family: var(--f-read); margin: 2em 0 0.6em; }
+.userstuff h3 { border-bottom: 1px solid var(--line); } /* AO3 draws a heavy double line under these */
 #chapters .userstuff em, #chapters .userstuff i { font-style: italic; }
 #chapters .userstuff a { text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 #chapters .userstuff ul, #chapters .userstuff ol { margin: 0 0 1em 1.5em; padding: 0; }
@@ -947,6 +948,7 @@ dl.subscription > dd input[type="submit"]:hover { background: var(--bg-2) !impor
   border: 1px solid var(--line-2) !important; border-radius: 6px !important; box-shadow: none !important; background-color: var(--bg) !important; color: var(--ink);
   padding: 0.4rem 0.6rem !important; height: auto; font: inherit; max-width: 100%; box-sizing: border-box;
 }
+textarea, #main textarea { font-size: 1.0625rem; line-height: 1.55; } /* room to read what you write, in every text box */
 /* Search forms: the top Search button sits on the section-label line instead of floating in a gap */
 form.search > fieldset:first-of-type { position: relative; }
 form.search > fieldset:first-of-type > p.submit { position: absolute; top: 0.4rem; right: 0; margin: 0 !important; padding: 0 !important; height: auto; }

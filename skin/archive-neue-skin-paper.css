@@ -45,7 +45,7 @@ ul.work.navigation, ul.navigation.actions, #main ul.navigation.actions, #main di
 #main ul.navigation.actions li, #main .navigation.actions.module li, ul.work.navigation li { text-align: left !important; }
 .intro .account p.actions a { display: inline-block !important; background: #2b2622 !important; color: #f7f0e8 !important; border: 1px solid #2b2622 !important; border-radius: 6px !important; box-shadow: none !important; text-shadow: none !important; padding: 0.55rem 1rem !important; font-size: 0.95rem !important; font-weight: 500 !important; line-height: 1.2 !important; }
 input[type="text"], input[type="search"], input[type="password"], input[type="email"], input[type="number"], textarea, select { font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif !important; font-size: 1rem !important; color: #2b2622 !important; background: #f7f0e8 !important; border: 1px solid #c9b99d !important; border-radius: 6px !important; box-shadow: none !important; padding: 0.45rem 0.6rem !important; max-width: 100% !important; }
-textarea { width: 100% !important; box-sizing: border-box !important; }
+textarea { width: 100% !important; box-sizing: border-box !important; font-size: 1.0625rem !important; line-height: 1.55 !important; }
 button, input[type="submit"], .actions a, .actions button, a.action { font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif !important; font-size: 0.9rem !important; font-weight: 500 !important; line-height: 1.2 !important; color: #2b2622 !important; background: #f7f0e8 !important; background-image: none !important; border: 1px solid #a9987b !important; border-radius: 6px !important; box-shadow: none !important; text-shadow: none !important; padding: 0.5rem 0.8rem !important; }
 input[type="submit"] { background: #2b2622 !important; color: #f7f0e8 !important; border-color: #2b2622 !important; }
 button, input[type="submit"], input[type="button"], input[type="reset"] { cursor: pointer !important; }
@@ -177,6 +177,7 @@ dl.work.meta dd.stats dl.stats dd { display: inline-block !important; margin: 0 
 #workskin .userstuff, .chapter .userstuff.module, #chapters .userstuff { font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif !important; font-size: 1.125rem !important; line-height: 1.7 !important; color: #2b2622 !important; background: none !important; border: 0 !important; padding: 0 !important; margin: 0 !important; overflow-wrap: break-word !important; }
 #chapters .userstuff p { margin: 0 0 1em !important; padding: 0 !important; text-align: left !important; }
 #chapters .userstuff h3.landmark { display: none !important; }
+.userstuff h3 { border-bottom: 1px solid #ddd0bb !important; }
 #chapters .userstuff blockquote { margin: 1.4em 0 !important; padding: 0 0 0 1em !important; border-left: 2px solid #c9b99d !important; }
 #chapters .userstuff hr { width: 3rem !important; margin: 2.2em auto !important; border: 0 !important; border-top: 1px solid #c9b99d !important; }
 #feedback { border-top: 1px solid #ddd0bb !important; margin-top: 2.5rem !important; padding-top: 1.25rem !important; }

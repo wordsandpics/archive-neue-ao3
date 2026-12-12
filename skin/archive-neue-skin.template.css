@@ -62,7 +62,7 @@ ul.work.navigation, ul.navigation.actions, #main ul.navigation.actions, #main di
 /* Inputs and buttons */
 .intro .account p.actions a { display: inline-block; background: {{ink}}; color: {{bg}}; border: 1px solid {{ink}}; border-radius: 6px; box-shadow: none; text-shadow: none; padding: 0.55rem 1rem; font-size: 0.95rem; font-weight: 500; line-height: 1.2; }
 input[type="text"], input[type="search"], input[type="password"], input[type="email"], input[type="number"], textarea, select { font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif; font-size: 1rem; color: {{ink}}; background: {{bg}}; border: 1px solid {{line2}}; border-radius: 6px; box-shadow: none; padding: 0.45rem 0.6rem; max-width: 100%; }
-textarea { width: 100%; box-sizing: border-box; }
+textarea { width: 100%; box-sizing: border-box; font-size: 1.0625rem; line-height: 1.55; }
 button, input[type="submit"], .actions a, .actions button, a.action { font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif; font-size: 0.9rem; font-weight: 500; line-height: 1.2; color: {{ink}}; background: {{bg}}; background-image: none; border: 1px solid {{btn}}; border-radius: 6px; box-shadow: none; text-shadow: none; padding: 0.5rem 0.8rem; }
 input[type="submit"] { background: {{ink}}; color: {{bg}}; border-color: {{ink}}; }
 /* Browsers keep the arrow over buttons; show the hand on anything that can be clicked, as links do */
@@ -220,6 +220,7 @@ dl.work.meta dd.stats dl.stats dd { display: inline-block; margin: 0 0.9rem 0 0;
 #workskin .userstuff, .chapter .userstuff.module, #chapters .userstuff { font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif; font-size: 1.125rem; line-height: 1.7; color: {{ink}}; background: none; border: 0; padding: 0; margin: 0; overflow-wrap: break-word; }
 #chapters .userstuff p { margin: 0 0 1em; padding: 0; text-align: left; }
 #chapters .userstuff h3.landmark { display: none; }
+.userstuff h3 { border-bottom: 1px solid {{line}}; } /* a thin line in place of AO3's double one */
 #chapters .userstuff blockquote { margin: 1.4em 0; padding: 0 0 0 1em; border-left: 2px solid {{line2}}; }
 #chapters .userstuff hr { width: 3rem; margin: 2.2em auto; border: 0; border-top: 1px solid {{line2}}; }
 #feedback { border-top: 1px solid {{line}}; margin-top: 2.5rem; padding-top: 1.25rem; }
