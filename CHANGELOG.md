@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.2
+Userstyle and skin.
+- **Mystery works:** the "?" square no longer sits on top of the titles.
+- **Skin:** the date has its own row, and there is less space between the rating and category line and between tags.
+
 ## 0.8.1
 Userstyle and skin.
 - **Work stats:** the icons and numbers sit closer together, so they fit on one line more often.
