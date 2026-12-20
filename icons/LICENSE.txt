@@ -1,4 +1,4 @@
-The stat icons are from Lucide. Their licences:
+The stat icons are from Lucide (https://lucide.dev/icons/). Their licences:
 
 ISC License. Copyright (c) 2026 Lucide Icons and Contributors
 Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is

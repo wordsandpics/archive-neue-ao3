@@ -18,7 +18,7 @@ The style is also listed on [userstyles.world](https://userstyles.world/style/31
 
 Stylus checks for new versions on its own. Other style extensions are untested and may not read the file or its settings.
 
-**Settings:** click the Stylus icon, then the gear next to Archive Neue. You can change the colour theme (follow system, light, dark, slate or paper), reading font, interface font, reading size, line height, text column width and accent colour. There is also a "Collapse long tag lists (work page)" option, off by default.
+**Settings:** click the Stylus icon, then the gear next to Archive Neue. You can change the colour theme (follow system, light, dark, slate or paper), reading font, interface font, reading size, line height, text column width and accent colour. Work stats show small icons instead of words; untick "Icons for work stats" to get the words back. There is also a "Collapse long tag lists (work page)" option, off by default.
 
 **Fonts:** the style loads Bitter (reading) and Instrument Sans (interface) from Google Fonts, so your browser contacts Google when an AO3 page loads. Both fonts are open-licensed. To use other fonts, change the font names in the settings (and the `@import` line at the top of the file if the font comes from Google Fonts).
 
@@ -35,13 +35,14 @@ Pick **one**. Each link opens the file as plain text, ready to select all and co
 - [Contrast](https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/skin/archive-neue-skin-contrast.css): light, with black text and darker lines; good for e-ink readers or if you prefer stronger contrast
 
 1. Log in to AO3, open your name, then **Preferences**, then **Skins & Archive Interface**, then **Create Site Skin**.
-2. Give it a title and paste the whole file into the CSS box. AO3 does not allow the word "Archive" in a skin title, so use something like "Neue Light" or "Neue Dark".
+2. Give it a title and paste the whole file into the CSS box. Work stats show icons instead of words; if you prefer words, first delete everything from the "ICONS FOR WORK STATS" comment to the end of the file. AO3 does not allow the word "Archive" in a skin title, so use something like "Neue Light" or "Neue Dark".
 3. Open **Advanced**, then **Media**. For a phone-only skin, tick `only screen and (max-width: 42em)`, which covers most phones, or `only screen and (max-width: 62em)` if you also want it on a tablet or e-reader. To use it on every screen, leave the Media boxes unticked. Leave the role on "add on to archive skin". Submit.
 4. Back in Preferences, press **Use** next to your new skin.
 
 Notes:
 - With a Media box ticked it only applies on narrow screens, so a desktop looks the same with or without it. Without one it applies everywhere.
 - It only uses fonts already on your device.
+- It loads the work stat icons from GitHub, so your browser contacts GitHub when an AO3 page loads. Delete the icons block (step 2) if you don't want that.
 - It does not follow the phone's light/dark setting. To switch, create the other skin the same way and press **Use** on it.
 - It does not update itself. When there is a new version, paste it over the old one.
 - AO3 does not read `@media` rules written inside a skin. The Media setting above is how the narrow-screen condition works.
@@ -66,4 +67,4 @@ Archive Neue is a fan-made style. It is not made, endorsed or supported by AO3 o
 
 ## Licence
 
-[MIT](LICENSE). Copyright (c) 2026 wordsandpics.
+[MIT](LICENSE). Copyright (c) 2026 wordsandpics. The stat icons are from [Lucide](https://lucide.dev) (ISC licence; the calendar icon is MIT, from Feather).

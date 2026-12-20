@@ -55,9 +55,9 @@ legend { background: none !important; border: 0 !important; box-shadow: none !im
 div.post.comment, .post.comment { background: none !important; border: 1px solid #8a8a8a !important; border-radius: 10px !important; box-shadow: none !important; }
 #add_comment_placeholder fieldset, div.post.comment fieldset { border: 0 !important; border-top: 0 !important; padding-top: 0 !important; box-shadow: none !important; }
 div.flash { background: none !important; border: 0 !important; padding: 0 !important; margin: 0 !important; }
-.flash.notice, .flash.error, .flash.caution, div.notice, div.error, p.notice { background: #eeeeee !important; border: 1px solid #8a8a8a !important; border-radius: 8px !important; color: #000000 !important; }
+.flash.notice, .flash.error, .flash.caution, div.notice, div.error, p.notice { background: #eeeeee !important; border: 1px solid #8a8a8a !important; border-radius: 8px !important; color: #000000 !important; box-shadow: none !important; }
 div.flash.notice, div.flash.error, div.flash.caution, div.flash.alert { padding: 0.75rem 1rem !important; margin: 0 0 1rem !important; box-shadow: none !important; background-image: none !important; text-shadow: none !important; }
-.kudos_notice, .kudos_error { background: #eeeeee !important; background-image: none !important; border: 1px solid #8a8a8a !important; border-radius: 8px !important; box-shadow: none !important; text-shadow: none !important; color: #000000 !important; padding: 0.75rem 1rem !important; margin: 0 0 1rem !important; }
+.kudos_notice, .kudos_error, #kudos_message.notice { background: #eeeeee !important; background-image: none !important; border: 1px solid #8a8a8a !important; border-radius: 8px !important; box-shadow: none !important; text-shadow: none !important; color: #000000 !important; padding: 0.75rem 1rem !important; margin: 0 0 1rem !important; }
 form.filters { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
 form.filters dt.filter-toggle { margin: 0 !important; padding: 0 !important; background: none !important; border: 0 !important; }
 form.filters button.expander, form.filters dt.filter-toggle button { display: block !important; width: 100% !important; text-align: left !important; background: none !important; background-image: none !important; border: 0 !important; border-top: 1px solid #8a8a8a !important; border-radius: 0 !important; box-shadow: none !important; padding: 0.8rem 0 !important; margin: 0 !important; font-weight: 600 !important; font-size: 1rem !important; color: #000000 !important; }
@@ -256,4 +256,22 @@ span.action.top, span.action.top a { background: none !important; background-ima
 #collection-form, form#new_collection_item { background: none !important; box-shadow: none !important; border: 0 !important; padding: 0 !important; }
 #collection-form dt label { color: #3a3a3a !important; font-size: 0.875rem !important; font-weight: 500 !important; }
 #collection-form p label, #bookmark-form p label { color: #000000 !important; }
+
+
+/* ===== ICONS FOR WORK STATS =====
+   Prefer words? Before pasting into AO3, delete everything from this comment to the end.
+   (AO3 removes comments when you save, so you can't find this spot afterwards.)
+   Icons: Lucide (https://lucide.dev), licence in the icons folder of the Archive Neue repository. */
+dl.stats dt.published, dl.stats dt.status, dl.stats dt.words, dl.stats dt.chapters, dl.stats dt.comments, dl.stats dt.kudos, dl.stats dt.bookmarks, dl.stats dt.hits, dl.stats dt.collections { font-size: 0 !important; margin: 0 !important; }
+dl.stats dd.published, dl.stats dd.status, dl.stats dd.words, dl.stats dd.chapters, dl.stats dd.comments, dl.stats dd.kudos, dl.stats dd.bookmarks, dl.stats dd.hits, dl.stats dd.collections, dl.work.meta dd.stats dl.stats dd.published, dl.work.meta dd.stats dl.stats dd.status, dl.work.meta dd.stats dl.stats dd.words, dl.work.meta dd.stats dl.stats dd.chapters, dl.work.meta dd.stats dl.stats dd.comments, dl.work.meta dd.stats dl.stats dd.kudos, dl.work.meta dd.stats dl.stats dd.bookmarks, dl.work.meta dd.stats dl.stats dd.hits, dl.work.meta dd.stats dl.stats dd.collections { position: relative !important; padding-left: 19px !important; }
+dl.stats dd.published::before, dl.stats dd.status::before, dl.stats dd.words::before, dl.stats dd.chapters::before, dl.stats dd.comments::before, dl.stats dd.kudos::before, dl.stats dd.bookmarks::before, dl.stats dd.hits::before, dl.stats dd.collections::before { content: "" !important; position: absolute !important; left: 0 !important; top: 50% !important; width: 14px !important; height: 14px !important; margin-top: -7px !important; background-size: 14px 14px !important; background-repeat: no-repeat !important; }
+dl.stats dd.published::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/published.png") !important; }
+dl.stats dd.status::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/status.png") !important; }
+dl.stats dd.words::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/words.png") !important; }
+dl.stats dd.chapters::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/chapters.png") !important; }
+dl.stats dd.comments::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/comments.png") !important; }
+dl.stats dd.kudos::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/kudos.png") !important; }
+dl.stats dd.bookmarks::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/bookmarks.png") !important; }
+dl.stats dd.hits::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/hits.png") !important; }
+dl.stats dd.collections::before { background-image: url("https://raw.githubusercontent.com/wordsandpics/archive-neue-ao3/main/icons/contrast/collections.png") !important; }
 
