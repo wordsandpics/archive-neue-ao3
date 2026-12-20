@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0
+Userstyle and skin.
+- **Stat icons:** small icons instead of words in work stats (words, chapters, kudos, hits and so on). On by default: untick "Icons for work stats" in the userstyle's settings, or delete the icons block at the end of the skin before pasting it.
+- **Skin, privacy:** the skin now loads these icons from GitHub.
+- **Header** (userstyle): the same width on every page, so the menu stays on one line.
+- **Kudos** (skin): the "Thank you for leaving kudos!" message no longer has an inner shadow.
+
 ## 0.7.8
 Userstyle and skin.
 - **Text boxes:** the text you type is bigger (work text, summary, notes, comments).
