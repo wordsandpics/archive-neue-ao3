@@ -24,13 +24,13 @@ HERE = Path(__file__).parent
 PHONE_WIDTH = "42em"          # AO3's own "narrow" breakpoint
 
 THEMES = {
-    "light": dict(bg="#ffffff", bg2="#f6f6f4", ink="#17171a", muted="#6b6b73",
+    "light": dict(bg="#ffffff", bg2="#f6f6f4", ink="#17171a", muted="#6b6b73", soft="#525258",
                   line="#e6e6e8", line2="#cfcfd4", btn="#a9a9b2", link="#2f54eb"),
     "dark":  dict(bg="#111113", bg2="#19191c", ink="#e9e9ea", muted="#9b9ba3",
                   line="#303036", line2="#4b4b53", btn="#4b4b53", link="#8da4f5"),
     "slate": dict(bg="#272e3d", bg2="#2f3748", ink="#e6e9ef", muted="#aeb6c6",
                   line="#3a4357", line2="#4b556b", btn="#4b556b", link="#8da4f5"),
-    "paper": dict(bg="#f7f0e8", bg2="#ede3d3", ink="#2b2622", muted="#6b6054",
+    "paper": dict(bg="#f7f0e8", bg2="#ede3d3", ink="#2b2622", muted="#6b6054", soft="#584f45",
                   line="#ddd0bb", line2="#c9b99d", btn="#a9987b", link="#2f54eb"),
 }
 
@@ -95,7 +95,7 @@ def draw_icons():
         folder = HERE.parent / "icons" / theme
         folder.mkdir(parents=True, exist_ok=True)
         for name, svg in ICONS.items():
-            svg = svg.replace('stroke="#000"', f'stroke="{colours["muted"]}" width="42" height="42"')
+            svg = svg.replace('stroke="#000"', f'stroke="{colours.get("soft", colours["muted"])}" width="42" height="42"')
             with tempfile.TemporaryDirectory() as tmp:
                 page = Path(tmp) / "icon.svg"
                 page.write_text(svg)
@@ -108,7 +108,7 @@ def icon_rules(theme):
     """The last block of every skin, with its comment kept, so it can be found and deleted."""
     every = lambda pattern: ", ".join(pattern.format(n) for n in ICONS)
     rules = (every("dl.stats dt.{}") + " { font-size: 0; margin: 0; }\n"
-             + every("dl.stats dd.{}") + ", " + every("dl.work.meta dd.stats dl.stats dd.{}") + " { position: relative; padding-left: 19px; }\n"  # the second list outranks the work info box's own "no padding"
+             + every("dl.stats dd.{}") + ", " + every("dl.work.meta dd.stats dl.stats dd.{}") + " { position: relative; padding-left: 17px; padding-right: 0; margin-right: 0.3rem; }\n"  # the second list outranks the work info box's own "no padding"
              + every("dl.stats dd.{}::before") + ' { content: ""; position: absolute; left: 0; top: 50%; width: 14px; '
                "height: 14px; margin-top: -7px; background-size: 14px 14px; background-repeat: no-repeat; }\n"
              + "".join(f'dl.stats dd.{n}::before {{ background-image: url("{ICON_URL}{theme}/{n}.png"); }}\n' for n in ICONS))
