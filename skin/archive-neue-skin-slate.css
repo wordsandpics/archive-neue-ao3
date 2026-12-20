@@ -73,25 +73,26 @@ ol.index, ul.index, ol.work.index, ol.bookmark.index { list-style: none !importa
 li.blurb { background: none !important; border: 0 !important; border-bottom: 1px solid #4b556b !important; border-radius: 0 !important; box-shadow: none !important; margin: 0 !important; padding: 2rem 0 !important; float: none !important; width: auto !important; list-style: none !important; min-height: 0 !important; }
 .blurb .header.module { margin: 0 0 0.35rem !important; padding: 0 !important; min-height: 0 !important; background: none !important; border: 0 !important; }
 .blurb h4.heading, .blurb h5.heading, .blurb .datetime, .blurb ul.tags, .blurb dl.stats { margin-left: 0 !important; padding-left: 0 !important; }
+.blurb .mystery .icon { display: none !important; }
 .blurb h4.heading { font-size: 1rem !important; font-weight: 400 !important; margin-top: 0 !important; margin-bottom: 0 !important; color: #aeb6c6 !important; }
 .blurb h4.heading a { color: #aeb6c6 !important; }
 .blurb h4.heading a[rel="author"] { color: #e6e9ef !important; font-weight: 500 !important; }
 .blurb h4.heading a:first-child { color: #e6e9ef !important; font-weight: 650 !important; font-size: 1.75rem !important; line-height: 1.2 !important; }
 .blurb h5.fandoms.heading { font-size: 0.875rem !important; font-weight: 400 !important; margin: 0.4rem 0 0 !important; }
 .blurb h5.fandoms a { color: #aeb6c6 !important; }
-.blurb .datetime { position: static !important; float: none !important; display: inline !important; margin: 0 !important; font-size: 0.8rem !important; font-weight: 500 !important; color: #e6e9ef !important; font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif !important; }
+.blurb .datetime { position: static !important; float: none !important; display: block !important; margin: 0.2rem 0 0 !important; font-size: 0.8rem !important; font-weight: 500 !important; color: #aeb6c6 !important; font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif !important; }
 ul.required-tags { display: inline !important; position: static !important; float: none !important; width: auto !important; height: auto !important; list-style: none !important; margin: 0.4rem 0 0 !important; padding: 0 !important; font-size: 0.8rem !important; font-weight: 500 !important; color: #e6e9ef !important; }
 ul.required-tags li { display: inline !important; float: none !important; position: static !important; width: auto !important; height: auto !important; margin: 0 !important; padding: 0 !important; background: none !important; visibility: visible !important; }
 ul.required-tags a, ul.required-tags span { display: inline !important; position: static !important; width: auto !important; height: auto !important; margin: 0 !important; padding: 0 !important; background: none !important; border: 0 !important; text-indent: 0 !important; color: #e6e9ef !important; visibility: visible !important; }
-ul.required-tags span.text { display: inline !important; font-size: 0.8rem !important; line-height: 1.4 !important; margin-right: 0.9rem !important; }
+ul.required-tags span.text { display: inline !important; font-size: 0.8rem !important; line-height: 1.4 !important; margin-right: 0.4rem !important; }
 ul.required-tags span.warnings { display: none !important; }
 ul.required-tags .text { color: #e6e9ef !important; font-weight: 500 !important; }
 ul.required-tags .rating .text { color: #e6e9ef !important; }
 .blurb ul.tags { list-style: none !important; float: none !important; width: auto !important; margin: 0.4rem 0 0 !important; padding: 0 !important; }
 .blurb ul.tags li:after { content: none !important; }
-.blurb ul.tags li { display: inline-block !important; background: none !important; border: 0 !important; padding: 0 !important; margin: 0 0.3rem 0.3rem 0 !important; font-size: 0.8rem !important; }
+.blurb ul.tags li { display: inline-block !important; background: none !important; border: 0 !important; padding: 0 !important; margin: 0 0.1rem 0.2rem 0 !important; font-size: 0.8rem !important; }
 .blurb ul.tags li a.tag, .blurb ul.tags li strong a.tag { display: inline-block !important; padding: 0 0.55rem !important; border: 1px solid #3a4357 !important; border-radius: 5px !important; background: none !important; color: #aeb6c6 !important; font-weight: 400 !important; }
-.blurb ul.tags li.warnings:has(+ li:not(.warnings)), .blurb ul.tags li.relationships:has(+ li.characters), .blurb ul.tags li.relationships:has(+ li.freeforms), .blurb ul.tags li.characters:has(+ li.freeforms) { margin-right: 0.8rem !important; }
+.blurb ul.tags li.warnings:has(+ li:not(.warnings)), .blurb ul.tags li.relationships:has(+ li.characters), .blurb ul.tags li.relationships:has(+ li.freeforms), .blurb ul.tags li.characters:has(+ li.freeforms) { margin-right: 0.4rem !important; }
 .blurb ul.tags li.relationships a.tag, .blurb ul.tags li.characters a.tag { color: #e6e9ef !important; background: #2f3748 !important; border-color: #4b556b !important; }
 .blurb ul.tags li.warnings a.tag { color: #e6e9ef !important; font-weight: 500 !important; background: rgba(230,233,239,0.09) !important; border-color: rgba(230,233,239,0.28) !important; }
 .blurb blockquote.summary, .blurb blockquote.userstuff { font-family: -apple-system, system-ui, "Helvetica Neue", sans-serif !important; font-size: 1rem !important; font-weight: 400 !important; line-height: 1.6 !important; margin: 1.75rem 0 0 !important; padding: 0 !important; border: 0 !important; background: none !important; text-align: left !important; }

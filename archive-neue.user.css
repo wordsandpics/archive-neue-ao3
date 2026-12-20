@@ -382,6 +382,8 @@ li.blurb, li.work.blurb, li.bookmark.blurb, li.series.blurb {
 li.blurb:first-child { padding-top: 0.75rem !important; }
 .blurb .header.module { position: relative; min-height: 0; background: none; border: 0; }
 .blurb h4.heading, .blurb h5.heading, .blurb .datetime, .blurb ul.tags, .blurb dl.stats { margin-left: 0 !important; padding-left: 0 !important; }
+/* Mystery works: AO3's "?" square would sit on top of the titles, so leave it out */
+.blurb .mystery .icon { display: none !important; }
 .blurb .datetime { font-family: var(--f-ui) !important; }
 .blurb h4.heading { margin-right: 6.5rem !important; text-wrap: wrap !important; } /* room for the date at the top right (AO3 reserved ~84px for the icon squares; balanced wrapping also made titles break early) */
 .blurb dl.stats { float: none !important; width: auto !important; clear: both; }
