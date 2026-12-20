@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.1
+Userstyle and skin.
+- **Work stats:** the icons and numbers sit closer together, so they fit on one line more often.
+- **Skin:** the numbers are darker and bold, like in the userstyle.
+
 ## 0.8.0
 Userstyle and skin.
 - **Stat icons:** small icons instead of words in work stats (words, chapters, kudos, hits and so on). On by default: untick "Icons for work stats" in the userstyle's settings, or delete the icons block at the end of the skin before pasting it.
